@@ -11,9 +11,8 @@ import {
 } from "react-leaflet";
 import "leaflet/dist/leaflet.css";
 
-// Import the exact same exported types used by WebcamsExplorer.
-// This is a type-only import, so it does not create a runtime circular import.
-import type { Webcam, WebcamDestination } from "./WebcamsExplorer";
+// Shared types live in a dedicated module, not in a React component.
+import type { Webcam, WebcamDestination } from "./types";
 
 type Props = {
   cameras: Webcam[];
